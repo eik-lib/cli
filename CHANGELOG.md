@@ -1,3 +1,10 @@
+## [3.2.6](https://github.com/eik-lib/cli/compare/v3.2.5...v3.2.6) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency tar to v7.5.24 ([#776](https://github.com/eik-lib/cli/issues/776)) ([3823834](https://github.com/eik-lib/cli/commit/3823834b685a7287d93de96cd23798f6c6dab54d))
+
 ## [3.2.5](https://github.com/eik-lib/cli/compare/v3.2.4...v3.2.5) (2026-11-16)
 
 
