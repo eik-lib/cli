@@ -1,3 +1,10 @@
+## [3.2.8](https://github.com/eik-lib/cli/compare/v3.2.7...v3.2.8) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency yargs to v18.2.1 ([#783](https://github.com/eik-lib/cli/issues/783)) ([84b70eb](https://github.com/eik-lib/cli/commit/84b70ebf2218ba529812860277957342160fc0fd))
+
 ## [3.2.7](https://github.com/eik-lib/cli/compare/v3.2.6...v3.2.7) (2026-12-14)
 
 
