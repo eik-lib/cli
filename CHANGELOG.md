@@ -1,3 +1,10 @@
+## [3.2.7](https://github.com/eik-lib/cli/compare/v3.2.6...v3.2.7) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency tinyrainbow to v3.2.1 ([#782](https://github.com/eik-lib/cli/issues/782)) ([350b970](https://github.com/eik-lib/cli/commit/350b970fb0947734074212be1538882ea4cd2545))
+
 ## [3.2.6](https://github.com/eik-lib/cli/compare/v3.2.5...v3.2.6) (2026-11-30)
 
 
