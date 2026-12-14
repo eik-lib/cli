@@ -59,11 +59,11 @@ describe("integrity", () => {
 		assert.strictEqual(result.name, "my-app");
 		assert.strictEqual(result.version, "1.0.0");
 		assert.ok(result.integrity);
-		assert.strictEqual(result.files[0].pathname, "/eik.json");
-		assert.ok(result.files[0].integrity);
-		assert.strictEqual(result.files[1].pathname, "/index.js");
-		assert.ok(result.files[1].integrity);
-		assert.strictEqual(result.files[2].pathname, "/index.css");
-		assert.ok(result.files[2].integrity);
+		assert.strictEqual(result.files.length, 3);
+		for (const pathname of ["/eik.json", "/index.js", "/index.css"]) {
+			const file = result.files.find((f) => f.pathname === pathname);
+			assert.ok(file, `${pathname} should be listed`);
+			assert.ok(file.integrity, `${pathname} should have integrity`);
+		}
 	});
 });
