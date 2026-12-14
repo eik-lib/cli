@@ -5,8 +5,15 @@ export default [
 	{
 		rules: {
 			"no-unused-vars": "off",
-			// yargs is a production dependency; migrating to sade is tracked separately
-			"e18e/ban-dependencies": ["error", { allowed: ["yargs"] }],
+			// These are production dependencies that e18e recommends replacing.
+			// Replacement is tracked separately, so the warnings are suppressed here.
+			// - yargs: migrating to sade
+			// - tar: migrating to modern-tar
+			// - semver: migrating to verkit
+			"e18e/ban-dependencies": [
+				"error",
+				{ allowed: ["yargs", "tar", "semver"] },
+			],
 		},
 	},
 	{ ignores: ["test/fixtures/*"] },

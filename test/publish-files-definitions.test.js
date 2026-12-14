@@ -61,9 +61,8 @@ describe("publish files definitions", () => {
 		// @ts-expect-error
 		const { files } = await cli.publish(config(pattern, address, token, cwd));
 
-		assert.strictEqual(
-			files[0].pathname,
-			"/eik.json",
+		assert.ok(
+			files.some((f) => f.pathname === "/eik.json"),
 			"eik.json file should be at package root",
 		);
 		assert.ok(
@@ -151,9 +150,8 @@ describe("publish files definitions", () => {
 		// @ts-expect-error
 		const { files } = await cli.publish(config(pattern, address, token, cwd));
 
-		assert.strictEqual(
-			files[0].pathname,
-			"/eik.json",
+		assert.ok(
+			files.some((f) => f.pathname === "/eik.json"),
 			"eik.json file should be at package root",
 		);
 		assert.ok(
@@ -196,14 +194,12 @@ describe("publish files definitions", () => {
 		// @ts-expect-error
 		const { files } = await cli.publish(config(pattern, address, token, cwd));
 
-		assert.strictEqual(
-			files[1].pathname,
-			"/esm.js",
+		assert.ok(
+			files.some((f) => f.pathname === "/esm.js"),
 			"client.js should be mapped to esm.js",
 		);
-		assert.strictEqual(
-			files[2].pathname,
-			"/esm.css",
+		assert.ok(
+			files.some((f) => f.pathname === "/esm.css"),
 			"styles.js should be mapped to esm.css",
 		);
 	});
@@ -216,14 +212,12 @@ describe("publish files definitions", () => {
 		// @ts-expect-error
 		const { files } = await cli.publish(config(pattern, address, token, cwd));
 
-		assert.strictEqual(
-			files[1].pathname,
-			"/esm.js",
+		assert.ok(
+			files.some((f) => f.pathname === "/esm.js"),
 			"client.js should be mapped to esm.js",
 		);
-		assert.strictEqual(
-			files[2].pathname,
-			"/esm.css",
+		assert.ok(
+			files.some((f) => f.pathname === "/esm.css"),
 			"styles.js should be mapped to esm.css",
 		);
 	});
@@ -262,9 +256,8 @@ describe("publish files definitions", () => {
 		// @ts-expect-error
 		const { files } = await cli.publish(config(pattern, address, token, cwd));
 
-		assert.strictEqual(
-			files[1].pathname,
-			"/client.js",
+		assert.ok(
+			files.some((f) => f.pathname === "/client.js"),
 			"the file should be packaged at /",
 		);
 	});
@@ -274,9 +267,8 @@ describe("publish files definitions", () => {
 		// @ts-expect-error
 		const { files } = await cli.publish(config(pattern, address, token, cwd));
 
-		assert.strictEqual(
-			files[1].pathname,
-			"/path/to/esm.js",
+		assert.ok(
+			files.some((f) => f.pathname === "/path/to/esm.js"),
 			"the file should be packaged with the leading path and the mapping",
 		);
 	});

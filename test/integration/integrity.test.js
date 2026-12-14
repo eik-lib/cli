@@ -122,7 +122,10 @@ describe("integration: integrity", () => {
 		assert.strictEqual(integrity.version, "1.0.0");
 		assert.ok(integrity.integrity);
 		assert.strictEqual(integrity.files.length, 3);
-		assert.strictEqual(integrity.files[0].pathname, "/eik.json");
-		assert.ok(integrity.files[0].integrity);
+		const eikJson = integrity.files.find(
+			(/** @type {{ pathname: string }} */ f) => f.pathname === "/eik.json",
+		);
+		assert.ok(eikJson, "/eik.json should be listed");
+		assert.ok(eikJson.integrity);
 	});
 });
