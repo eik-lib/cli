@@ -1,3 +1,10 @@
+## [3.2.9](https://github.com/eik-lib/cli/compare/v3.2.8...v3.2.9) (2026-12-14)
+
+
+### Bug Fixes
+
+* update tar to latest version ([#786](https://github.com/eik-lib/cli/issues/786)) ([eb084e2](https://github.com/eik-lib/cli/commit/eb084e29a8dcb083aa36cc94c6a3610c67e2ce00))
+
 ## [3.2.8](https://github.com/eik-lib/cli/compare/v3.2.7...v3.2.8) (2026-12-14)
 
 
