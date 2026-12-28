@@ -1,3 +1,10 @@
+## [3.2.10](https://github.com/eik-lib/cli/compare/v3.2.9...v3.2.10) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update dependency yargs-parser to v22.0.1 ([#787](https://github.com/eik-lib/cli/issues/787)) ([ae86723](https://github.com/eik-lib/cli/commit/ae8672324b79d579954d61c2520a4dc713800bb3))
+
 ## [3.2.9](https://github.com/eik-lib/cli/compare/v3.2.8...v3.2.9) (2026-12-14)
 
 
