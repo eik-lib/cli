@@ -51,7 +51,7 @@
     "tar": "8.1.8",
     "tinyrainbow": "3.2.1",
     "yargs": "18.2.1",
-    "yargs-parser": "22.0.0"
+    "yargs-parser": "22.0.1"
   },
   "overrides": {
     "semantic-release-slack-bot": {
