@@ -1,3 +1,10 @@
+## [3.2.12](https://github.com/eik-lib/cli/compare/v3.2.11...v3.2.12) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency tar to v8.2.1 [security] ([#790](https://github.com/eik-lib/cli/issues/790)) ([55e2442](https://github.com/eik-lib/cli/commit/55e24422e3f18174022d1e321bce1e17eee63517))
+
 ## [3.2.11](https://github.com/eik-lib/cli/compare/v3.2.10...v3.2.11) (2026-12-30)
 
 
